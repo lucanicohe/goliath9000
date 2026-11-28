@@ -1,3 +1,4 @@
+[Goliath_9000_JP (2).pptx](https://github.com/user-attachments/files/35540181/Goliath_9000_JP.2.pptx)
 https://lucanicohe.github.io/goliath9000/
 
 
